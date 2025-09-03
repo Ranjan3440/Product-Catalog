@@ -34,7 +34,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v2
         with:
           aws-access-key-id: ${{ secrets.AKIAU2UST6DLO3QGXI5M}}
-          aws-secret-access-key: ${{ secrets./zkQc46Fiv7u79Acd297ng5v+VsRWlOuHk4Ou4Vd}}
+          aws-secret-access-key: ${{ secrets.zkQc46Fiv7u79Acd297ng5v+VsRWlOuHk4Ou4Vd}}
           aws-region: ${{ github.event.inputs.region }}
 
       - name: Install AWS CLI
@@ -65,7 +65,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v2
         with:
           aws-access-key-id: ${{ secrets.AKIAU2UST6DLO3QGXI5M}}
-          aws-secret-access-key: ${{ secrets./zkQc46Fiv7u79Acd297ng5v+VsRWlOuHk4Ou4Vd }}
+          aws-secret-access-key: ${{ secrets.zkQc46Fiv7u79Acd297ng5v+VsRWlOuHk4Ou4Vd }}
           aws-region: ${{ github.event.inputs.region }}
 
       - name: Install kubectl
